@@ -1,0 +1,18 @@
+{
+  "note": "Win rates from our original experiments (report, sections 4.1 to 4.6). 600 games per condition, 2000 forward-model calls per decision for every agent; standard error of a win rate about 0.021. Values marked approx were reported as approximate.",
+  "vanilla": {
+    "2p": {"MCTS": 0.80, "RHEA": 0.20},
+    "3p": {"MCTS": 0.55, "RHEA": 0.45, "OSLA": 0.00},
+    "4p_approx": {"RHEA": 0.45, "MCTS_each_of_two": 0.30, "OSLA": 0.00}
+  },
+  "rhea_tuning_2p_vs_mcts": [
+    ["vanilla", 0.20], ["horizon 15", 0.24], ["prefix-preserving crossover", 0.26],
+    ["rank selection", 0.27], ["shift-left buffer", 0.28], ["MCTS-seeded population (500 short rollouts)", 0.46]
+  ],
+  "mcts_guidance": {
+    "single_heuristic_approx": {"2p_vs_vanilla_mcts": [0.35, 0.65], "3p_variant_vanillaMCTS_RHEA": [0.40, 0.30, 0.20]},
+    "hybrid": {"2p_vs_vanilla_mcts": [0.50, 0.50], "3p_variant_vanillaMCTS_RHEA": [0.45, 0.30, 0.25]},
+    "hybrid_plus_progressive_bias": {"2p_vs_vanilla_mcts": [0.55, 0.45], "3p_variant_vanillaMCTS_RHEA": [0.50, 0.31, 0.19]}
+  },
+  "rhea_plus_single_heuristic_approx": {"2p_vs_vanilla_rhea": [0.30, 0.60], "3p": 0.45}
+}

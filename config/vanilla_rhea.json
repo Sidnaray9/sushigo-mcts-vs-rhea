@@ -1,0 +1,14 @@
+{
+  "class" : "players.rhea.RHEAParams",
+  "horizon" : 10,
+  "discountFactor" : 0.9,
+  "populationSize" : 10,
+  "childCount" : 10,
+  "crossoverType" : "UNIFORM",
+  "eliteCount" : 1,
+  "selectionType" : "TOURNAMENT",
+  "tournamentSize" : 5,
+  "budgetType" : "BUDGET_FM_CALLS",
+  "budget" : 2000,
+  "breakMS" : 0
+}

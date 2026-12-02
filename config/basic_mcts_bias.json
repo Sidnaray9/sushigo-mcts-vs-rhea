@@ -1,0 +1,12 @@
+{
+  "class": "players.basicMCTSbias.BasicMCTSParams",
+  "K": 1.0,
+  "rolloutLength": 12,
+  "maxTreeDepth": 30,
+  "heuristic": {
+    "class": "games.sushigo.SushiGoHybridHeuristic"
+  },
+  "budgetType": "BUDGET_FM_CALLS",
+  "budget": 2000,
+  "breakMS": 0
+}
